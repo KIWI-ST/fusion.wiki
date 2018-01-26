@@ -1,0 +1,1 @@
+一个最常用的方法 gl.getProgramParameter(program,pnam)，通过此方法寻找program中可用的attributes和uniforms，并进行赋值。
