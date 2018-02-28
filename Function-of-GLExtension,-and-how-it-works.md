@@ -1,0 +1,2 @@
+1.根据浏览器版本预填充extension
+2.根据可用的extension,使用gl.getExtension 载入插件
